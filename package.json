@@ -1,0 +1,14 @@
+{
+  "name": "mini-pay",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "dev": "node --watch --env-file=.env app.js"
+  },
+  "author": "Jesús Antonio Zúñiga Arce <jzuniga@uabcs.mx>",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
